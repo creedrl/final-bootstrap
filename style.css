@@ -1,0 +1,182 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+h1 {
+	color: #fffdf1;
+}
+
+h2 {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+  color: #a9c4bf
+}
+
+h3 {
+  font-family: "Neonderthaw", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3rem;
+  color: #62202F;
+}
+
+p, li {
+  font-family: "Cutive Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: #4c1d03;
+}
+
+#dish p {
+  text-align: center;
+  margin-top: -20px;
+}
+
+#method h2 {
+	color: #4c1d03;
+}
+
+#home-title {
+    font-size: 4rem;
+}
+
+section {
+  padding: 50px;
+}
+
+
+
+
+
+/* striped background */
+.background {
+  background: repeating-linear-gradient(
+    to bottom, 
+    #b49e02,
+    #b49e02 20px,
+    #a9c4bf 20px,
+    #a9c4bf 40px
+  );
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px;
+  margin-top: 50px;
+}
+
+
+
+
+
+/* paper */
+.paper {
+  background: #fffdf1;                         
+  max-width: 1200px;
+  box-shadow: 0 0 40px rgba(0,0,0,0.2);      
+}
+
+
+
+
+
+/* texture */
+.paper-texture {
+  position: relative;     
+  background: #fff;
+  overflow: hidden;       
+}
+
+.paper-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;  
+  background: url("crumpledpaper.jpg");
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.no-texture {
+  position: relative;
+  background-color: #a9c4bf; 
+  padding: 4rem;
+}
+
+.no-texture::before {
+  content: none !important; 
+}
+
+
+
+
+
+/* css overrides */
+.bg-dark {
+  --bs-bg-opacity: 1;
+  background-color: #62202F !important;
+}
+
+.navbar-brand {
+  font-family: "Cutive Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bg-primary {
+  background-color: #4c1d03 !important;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  padding: 20px;
+  font-family: "Neonderthaw", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem !important;
+  color: #62202F !important;
+  transform: rotate(-1deg);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #4c1d03;
+    color: #fffcf0;
+}
+
+
+
+
+/* about section */
+.headshot {
+  width: 80%;
+  display: block;       
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.bio-padding {
+  padding-right: 2rem;
+}
+
+.button {
+  display: block;     
+  margin: 0 auto;;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #62202F;
+    --bs-btn-border-color: #62202F;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #62202F;
+    --bs-btn-hover-border-color: #62202F;
+    --bs-btn-focus-shadow-rgb: 13, 110, 253;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #62202F;
+    --bs-btn-active-border-color: #62202F;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #62202F;
+    --bs-btn-disabled-bg: transparent;
+    --bs-btn-disabled-border-color: #62202F;
+    --bs-gradient: none;}
+
+
+
+
+
+
